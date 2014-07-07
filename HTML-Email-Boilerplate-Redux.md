@@ -1,0 +1,1 @@
+Welcome to the HTML Email Boilerplate Redux, a hybrid of the popular HTML email boilerplate by [Sean Powell](http://htmlemailboilerplate.com/), and the [Email on Acid](http://www.emailonacid.com/blog/details/C13/html_boilerplate) boilerplate. It combines the best of both worlds aiming to provide a more up to date version with the current trends of HTML email compatibility.
