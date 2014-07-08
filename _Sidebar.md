@@ -2,5 +2,7 @@
 
 **2. Boilerplate versions**
 
-* [Stable Version](https://github.com/centralcollegenottingham/html-email-boilerplate-redux/wiki/Stable-Version)
-* [Experimental Version](https://github.com/centralcollegenottingham/html-email-boilerplate-redux/wiki/Experimental-Version)
+**2a [Stable Version](https://github.com/centralcollegenottingham/html-email-boilerplate-redux/wiki/Stable-Version)**
+	* [With Guidelines](https://github.com/centralcollegenottingham/html-email-boilerplate-redux/wiki/Stable-Version#stable-with-guidelines)
+	* [Without Guidelines](https://github.com/centralcollegenottingham/html-email-boilerplate-redux/wiki/Stable-Version#stable-without-guidelines)
+**2b [Experimental Version](https://github.com/centralcollegenottingham/html-email-boilerplate-redux/wiki/Experimental-Version)**
