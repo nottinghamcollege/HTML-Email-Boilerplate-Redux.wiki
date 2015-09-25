@@ -8,7 +8,7 @@ This version is heavily commented and explains pretty much every line of the boi
 
 ### Stable Without Guidelines
 
-This version of the boilerplate is ready for use and provides the foundation for your email campaign. It is exactly the same as the version with guidelines but has all the guidance commented removed.
+This version of the boilerplate is ready for use and provides the foundation for your email campaign. It is exactly the same as the version with guidelines but has all the guidance comments removed.
 
 **Always use this version in any live email campaign**
 
