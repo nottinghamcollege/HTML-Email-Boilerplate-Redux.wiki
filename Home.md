@@ -1,6 +1,6 @@
-# HTML Email Boilerplate Redux Wiki (HEBR)
+# HTML Email Boilerplate Redux Wiki
 
-Welcome to the HTML Email Boilerplate Redux Wiki. Here you can find additional development/reference information when using HEBR
+Welcome to the HTML Email Boilerplate Redux Wiki. Here you can find additional development/reference information when using this email boilerplate
 
 ### Did you know?
 
